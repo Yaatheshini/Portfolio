@@ -701,7 +701,7 @@ function SocialSidebar() {
   )
 }
 
-// ─── Road Rash Biker (follows cursor at bottom) ────────────────────────────────
+// ─── Bike (follows cursor at bottom) ────────────────────────────────
 
 function RoadRashCharacter() {
   const containerRef = useRef(null)
@@ -982,7 +982,7 @@ function HintToast() {
             display: 'flex', alignItems: 'center', gap: 14,
           }}>
           <span>🏍️</span>
-          <span style={{ color: '#ffffff' }}>Biker follows your <span style={{ color: '#F0C010' }}>cursor</span> at the bottom</span>
+          <span style={{ color: '#ffffff' }}>Bike follows your <span style={{ color: '#F0C010' }}>cursor</span> at the bottom</span>
           <span style={{ color: '#38bdf8' }}>·</span>
           <span style={{ color: '#ffffff' }}>Check <span style={{ color: '#F0C010' }}>quest tracker</span> ↗</span>
           <button onClick={() => setVisible(false)} aria-label="Dismiss hint"
@@ -1114,7 +1114,7 @@ export default function HUDConcept() {
             background: 'radial-gradient(ellipse 90% 90% at 50% 50%, rgba(10,30,80,0.25) 0%, rgba(5,12,26,0.7) 100%)'
           }} />
 
-          {/* Road Rash biker — follows cursor at bottom */}
+          {/* Bike — follows cursor at bottom */}
           <TerrainStrip />
           <RoadRashCharacter />
 
