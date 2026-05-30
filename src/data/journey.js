@@ -1,5 +1,5 @@
 export const JOURNEY_1_TASKS = [
-  { id: 'sec-demo', label: 'Play Demo', href: '/video' },
+  { id: 'sec-demo', label: 'Watch Demo', href: '/video' },
 ]
 
 export const JOURNEY_2_SECTIONS = [

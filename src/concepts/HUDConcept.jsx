@@ -1011,7 +1011,7 @@ function WatchVideoButton({ style = {} }) {
       }}
     >
       <span aria-hidden="true" style={{ fontSize: 18 }}>▶</span>
-      VIEW DEMO
+      WATCH DEMO
     </Link>
   )
 }
@@ -1187,18 +1187,7 @@ export default function HUDConcept() {
                 <WatchVideoButton />
               </motion.div>
               <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 1.35 }} style={{ marginTop: 40, maxWidth: 500 }}>
-                <div style={{ display: 'flex', justifyContent: 'space-between', marginBottom: 8 }}>
-                  <span style={{ fontFamily: 'monospace', fontSize: 10, color: '#F0C010', letterSpacing: '0.1em', fontWeight: 600 }}>EXPERIENCE POINTS</span>
-                  <span style={{ fontFamily: 'monospace', fontSize: 10, color: '#fbbf24', fontWeight: 700 }}>LV.2 · ADVANCED BEGINNER</span>
-                </div>
-                <div role="progressbar" aria-valuenow={72} aria-valuemin={0} aria-valuemax={100} aria-label="Career progress"
-                  style={{ height: 6, background: 'rgba(56,189,248,0.1)', borderRadius: 3, overflow: 'hidden', border: '1px solid rgba(56,189,248,0.15)' }}>
-                  <motion.div initial={{ width: 0 }} animate={{ width: '72%' }} transition={{ delay: 1.6, duration: 1.5, ease: [0.16, 1, 0.3, 1] }}
-                    style={{ height: '100%', background: '#38bdf8', borderRadius: 3, position: 'relative' }}>
-                    <motion.div aria-hidden="true" animate={{ x: ['-100%', '300%'] }} transition={{ duration: 1.5, repeat: Infinity, ease: 'linear', repeatDelay: 2.5 }}
-                      style={{ position: 'absolute', inset: 0, background: 'rgba(255,255,255,0.28)', width: '28%' }} />
-                  </motion.div>
-                </div>
+                <div aria-hidden="true" style={{ height: 2, background: '#38bdf8', borderRadius: 1 }} />
               </motion.div>
             </div>
             <div aria-hidden="true" style={{ position: 'absolute', bottom: 48, right: 64, fontFamily: 'monospace', fontSize: 11, lineHeight: 2.2, textAlign: 'right' }}>
